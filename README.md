@@ -1,5 +1,8 @@
 # 奶蛙 Naiwa 鼠标光标（Windows）
 
+> 🚀 **网盘高速下载（夸克网盘）**：<https://pan.quark.cn/s/e017b7254353>
+> 永久有效 · 无提取码 · 国内直连满速，下载后解压双击 `install.bat` 即可使用
+
 ![奶蛙光标总览](preview_light.png)
 
 一套原创「奶蛙 Naiwa」主题 Windows 鼠标光标，圆滚滚的奶黄色小青蛙陪你完成每一次点击。🐸
