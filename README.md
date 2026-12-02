@@ -1,7 +1,7 @@
 # 奶蛙 Naiwa 鼠标光标（Windows）
 
-> 🚀 **网盘高速下载（夸克网盘）**：<https://pan.quark.cn/s/71708a15f862>
-> 永久有效 · 无提取码 · 国内直连满速，下载后解压双击 `install.bat` 即可使用
+> 🚀 **网盘高速下载（夸克网盘·更新站）**：<https://pan.quark.cn/s/3d014a7d52dc>
+> 永久有效 · 无提取码 · 文件夹分享，后续更新自动同步到同一链接 · 下载后解压双击 `install.bat` 即可使用
 
 ![奶蛙光标总览（中英双语）](preview_bilingual.png)
 
