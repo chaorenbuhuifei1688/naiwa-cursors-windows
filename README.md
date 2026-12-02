@@ -69,10 +69,6 @@ pwsh -File install.ps1
 | `Pin.cur` | 位置选择 | 定位图钉 |
 | `Person.cur` | 人员选择 | 人物 |
 
-## 🖼️ 深色底预览
-
-![奶蛙光标深色预览](preview.png)
-
 ## 📄 开源协议
 
 [MIT License](LICENSE) © 2026 Naiwa Cursors
